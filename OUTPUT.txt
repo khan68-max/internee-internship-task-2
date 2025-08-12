@@ -1,0 +1,8 @@
+=== Skills Extracted from Job Description ===
+['plus', 'experience', 'model', 'nlp', 'developer', 'development', 'python', 'learning', 'data', 'background', 'science', 'machine', 'building', 'dashboard', 'knowledge', 'candidate']
+
+=== Resume Match Results ===
+     Resume  Match Score (%)
+0  Resume 1            22.43
+1  Resume 2            14.01
+2  Resume 3            13.03
